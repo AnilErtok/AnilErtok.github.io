@@ -27,3 +27,4 @@
 .contact-label{margin:0 0 11px;color:#88714d;font-size:9px;letter-spacing:.17em;font-weight:600}
 .email-link{font-size:clamp(20px,2.4vw,30px)}
 @media(max-width:600px){.contact-header{grid-template-columns:1fr;gap:16px}.contact h2{font-size:38px}.contact-note{font-size:12px}.contact-bottom{margin-top:32px;padding-top:20px;gap:25px}.email-link{font-size:22px}}
+.art-grid > .art-card:nth-child(n){margin-top:0}
