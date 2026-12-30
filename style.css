@@ -38,4 +38,5 @@
 .email-link{font-size:clamp(23px,2.3vw,30px)}
 .social-links{gap:14px 22px;max-width:540px}
 .contact .social-links a{font-size:12px}
+@media(max-width:850px){.contact-header{grid-template-columns:1fr;gap:16px}.contact-note{margin:0;max-width:520px}.contact-bottom{flex-direction:column;align-items:flex-start;gap:22px}.contact .social-links{max-width:100%;justify-content:flex-start}}
 @media(max-width:600px){.contact.section-wrap{padding:72px 22px 78px}.contact-header{gap:14px}.contact h2{font-size:40px}.contact-note{font-size:12px}.contact-bottom{margin-top:30px;gap:24px}.email-link{font-size:21px}.contact .social-links{gap:14px 18px}.contact .social-links a{font-size:11px}}
