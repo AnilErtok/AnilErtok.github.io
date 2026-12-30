@@ -1,250 +1,120 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anıl Ertok | Profesyonel Web Sitesi</title>
-
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171715">
+  <meta name="description" content="Prof. Dr. Anıl Ertok'un çevrimiçi kişisel sergisi ve sanat çalışmaları.">
+  <title>Anıl Ertok — Çevrimiçi Kişisel Sergi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <header class="site-header">
+    <a class="wordmark" href="#baslangic" aria-label="Anıl Ertok, ana sayfa">ANIL ERTOK<span>Sanatçı · Akademisyen</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <a href="#sergi">Yeni sergi</a><a href="#hakkimda">Hakkımda</a><a href="#arsiv">Sergi arşivi</a><a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
 
-    <!-- HERO / HEADER -->
-<header class="hero">
-    <div class="nav-container">
-        <div class="logo">
-            <a href="#"><img src="img/logo.png" alt="logo"></a>
-        </div>
-
-        <nav>
-            <ul>
-                <li><a href="#hakkimda">Hakkımda</a></li>
-                <li><a href="#projeler">Sergi</a></li>
-                <li><a href="#iletisim">İletişim</a></li>
-            </ul>
-        </nav>
-    </div>
-
-    <div class="hero-content-wrapper">
-        <div class="hero-photo">
-            <img src="img/kisiselfoto.jpeg" alt="Prof. Dr. Anıl Ertok">
-        </div>
-        <div class="hero-text">
-            <h1>Prof. Dr. Anıl Ertok</h1>
-            <p>Sanat · Akademi · Tasarım · Araştırma</p>
-        </div>
-    </div>
-</header>
-
-
-
-    <!-- HAKKIMDA -->
-    <section id="hakkimda" class="section fade-in">
-        <h2>Hakkımda</h2>
-
-        <p>1972 doğumlu Prof. Dr. Anıl Ertok Marmara Üniversitesi Resim İş Eğitimi Bölümünü
-            1995 yılında tamamlamış ve ardından başladığı aynı Üniversitenin Sosyal Bilimler
-            Enstitüsünde Yüksek Lisans eğitimini 1998 yılında tamamlamıştır. 1996 yılında
-            Çanakkale Onsekiz Mart Üniversitesinde ilk önce Okutman sonrasında Araştırma
-            Görevlisi olarak çalışma hayatına Akademisyen olarak başlamıştır.</p>
-
-        <p>Aynı yıl Gazi Üniversitesi Eğitim bilimleri Enstitüsünde Doktora programına başlayan
-            Ertok 2005 yılında mezun olarak Çanakkale Onsekiz Mart Üniversitesine geri dönerek 3 yıl
-            çalıştıktan sonra 2009 yılında Karabük Üniversitesi Safranbolu Fethi Toker Güzel Sanatlar
-            ve Tasarım Fakültesi Resim Bölümüne geçiş yapmıştır. 2016 yılında Doçent Dr, 2021 yılında Prof. Dr.
-            ünvanı almıştır. Halen aynı Üniversitede Prof. Dr olarak görev yapmaktadır.</p>
-
-        <p>Çalıştığı 29 yıllık meslek hayatının 20 yıl kadarı Bölüm Başkanlığı, Dekan Yardımcılığı,
-            Meslek Yüksek Okulu Müdürlüğü gibi çeşitli yöneticiliklerde bulunmuş, 2016–2023 yılları arası
-            Rektör Danışmanlığı, 2021–2024 arası Safranbolu Güzel Sanatlar ve Tasarım Fakültesi Dekanlığı
-            görevlerini yapmıştır.</p>
-
-        <p>Anıl Ertok’un açmış olduğu 6 kişisel sergisi ve ulusal–uluslararası pek çok karma sergisi bulunmaktadır.
-            Yayınlamış olduğu <em>Temel Tasarım</em> adlı bir kitabı ve birçok kitapta bölüm yazarlıkları ile
-            makaleleri bulunmaktadır.</p>
+  <main>
+    <section class="intro" id="baslangic" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><span class="live-dot"></span> ÇEVRİMİÇİ KİŞİSEL SERGİ · 21—31 ARALIK 2026</p>
+        <h1 id="intro-title">Anıl Ertok<span>Yeni kişisel sergi</span></h1>
+        <p class="intro-note">Resim, iz ve belleğin kesiştiği yeni bir seçki. Sergiyi çevrimiçi keşfedin.</p>
+        <a class="text-link" href="#sergi">Sergiye göz at <span aria-hidden="true">↘</span></a>
+      </div>
+      <a class="intro-art" href="img/sergi afiş.jpeg" data-lightbox data-caption="Çevrimiçi Kişisel Sergi · 21—31 Aralık 2026">
+        <img src="img/sergi afiş.jpeg" alt="Anıl Ertok çevrimiçi kişisel sergi afişi, 21–31 Aralık 2026" fetchpriority="high">
+        <span class="art-index">SERGİ 2026 <span>↗</span></span>
+      </a>
+      <div class="intro-foot"><span>PROF. DR. ANIL ERTOK</span><span>RESİM · AKADEMİ · ARAŞTIRMA</span><a href="#sergi">Aşağı kaydır ↓</a></div>
     </section>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-    // -------------------- SMOOTH SCROLL --------------------
-    document.querySelectorAll('nav a').forEach(link => {
-        link.addEventListener('click', e => {
-            e.preventDefault();
-            const target = document.querySelector(link.getAttribute('href'));
-            if (target) {
-                target.scrollIntoView({ behavior: "smooth" });
-            }
-        });
-    });
+    <section class="exhibition section-wrap" id="sergi" aria-labelledby="exhibition-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 — GÜNCEL SERGİ</p><h2 id="exhibition-title">Yakından bakın.</h2></div>
+        <p class="heading-note">Sekiz eserlik seçki<br>Görselleri büyütmek için dokunun.</p>
+      </div>
+      <div class="art-grid">
+        <a class="art-card art-card--large" href="img/sergiafişresim1.jpeg" data-lightbox data-caption="Yeni sergiden eser · 01"><img src="img/sergiafişresim1.jpeg" alt="Çiçek motifleriyle iç içe geçmiş portre, yeni sergi eseri 1" loading="lazy"><span class="art-caption"><span>Eser</span><span>01 / 08</span></span></a>
+        <a class="art-card art-card--tall" href="img/sergiafişresim2.jpeg" data-lightbox data-caption="Yeni sergiden eser · 02"><img src="img/sergiafişresim2.jpeg" alt="Renkli katmanlar ve portre, yeni sergi eseri 2" loading="lazy"><span class="art-caption"><span>Eser</span><span>02 / 08</span></span></a>
+        <a class="art-card" href="img/sergiafişresim3.jpeg" data-lightbox data-caption="Yeni sergiden eser · 03"><img src="img/sergiafişresim3.jpeg" alt="Renkli, dokulu portre kompozisyonu, yeni sergi eseri 3" loading="lazy"><span class="art-caption"><span>Eser</span><span>03 / 08</span></span></a>
+        <a class="art-card" href="img/sergiafişresim4.jpg" data-lightbox data-caption="Yeni sergiden eser · 04"><img src="img/sergiafişresim4.jpg" alt="Mavi ve toprak tonlarında soyut kompozisyon, yeni sergi eseri 4" loading="lazy"><span class="art-caption"><span>EserV</span><span>04 / 08</span></span></a>
+        <a class="art-card art-card--wide" href="img/sergiafişresim5.jpg" data-lightbox data-caption="Yeni sergiden eser · 05"><img src="img/sergiafişresim5.jpg" alt="Üç boyutlu figür ve renkli yüzey, yeni sergi eseri 5" loading="lazy"><span class="art-caption"><span>Eser</span><span>05 / 08</span></span></a>
+        <a class="art-card" href="img/sergiafişresim6.jpg" data-lightbox data-caption="Yeni sergiden eser · 06"><img src="img/sergiafişresim6.jpg" alt="Mavi ve mor tonlarda kabartmalı resim, yeni sergi eseri 6" loading="lazy"><span class="art-caption"><span>EserI</span><span>06 / 08</span></span></a>
+        <a class="art-card" href="img/sergiafişresim7.jpg" data-lightbox data-caption="Yeni sergiden eser · 07"><img src="img/sergiafişresim7.jpg" alt="Dokulu portre ve altın tonları, yeni sergi eseri 7" loading="lazy"><span class="art-caption"><span>EserII</span><span>07 / 08</span></span></a>
+        <a class="art-card art-card--large" href="img/sergiafişresim8.jpg" data-lightbox data-caption="Yeni sergiden eser · 08"><img src="img/sergiafişresim8.jpg" alt="Çiçek ve portre katmanlarından oluşan kompozisyon, yeni sergi eseri 8" loading="lazy"><span class="art-caption"><span>EserIII</span><span>08 / 08</span></span></a>
+      </div>
+      <div class="poster-row"><div><p class="eyebrow">SERGİ AFİŞİ</p><p>21—31 Aralık 2026 · Çevrimiçi</p></div><a href="img/sergi afiş.jpeg" data-lightbox data-caption="Çevrimiçi Kişisel Sergi afişi"><span>Afişi görüntüle</span><span aria-hidden="true">↗</span></a></div>
+    </section>
 
-    // -------------------- AKTİF MENÜ --------------------
-    window.addEventListener('scroll', () => {
-        const sections = document.querySelectorAll("section");
-        const scrollPos = window.scrollY + 150;
+    <section class="about section-wrap" id="hakkimda" aria-labelledby="about-title">
+      <div class="about-label"><p class="eyebrow">02 — SANATÇI</p><h2 id="about-title">Sanat ve<br>akademi arasında.</h2><a href="mailto:anilertok@gmail.com">Birlikte çalışalım ↗</a></div>
+      <div class="about-copy"><p class="about-lead">Prof. Dr. Anıl Ertok, resim pratiğini akademik üretim ve sanat eğitimiyle birlikte sürdürüyor.</p>
+        <p>1972 doğumlu Ertok, Marmara Üniversitesi Resim İş Eğitimi Bölümünü 1995 yılında tamamladı. Aynı üniversitenin Sosyal Bilimler Enstitüsünde yüksek lisans eğitimini 1998 yılında bitirdi. 1996’da Çanakkale Onsekiz Mart Üniversitesinde akademisyen olarak çalışmaya başladı.</p>
+        <p>Gazi Üniversitesi Eğitim Bilimleri Enstitüsünde 2005 yılında doktorasını tamamladı. 2009’da Karabük Üniversitesi Safranbolu Fethi Toker Güzel Sanatlar ve Tasarım Fakültesi Resim Bölümüne geçti; 2016’da doçent, 2021’de profesör unvanını aldı.</p>
+        <p>Akademik yaşamında bölüm başkanlığı, dekan yardımcılığı, müdürlük, rektör danışmanlığı ve dekanlık görevleri üstlendi. Kişisel ve karma sergilerinin yanı sıra <em>Temel Tasarım</em> kitabı, kitap bölümleri ve makaleleri bulunuyor.</p>
+      </div>
+    </section>
 
-        sections.forEach(sec => {
-            if (scrollPos > sec.offsetTop && scrollPos < sec.offsetTop + sec.offsetHeight) {
-                document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
-                const activeLink = document.querySelector(`nav a[href="#${sec.id}"]`);
-                if (activeLink) activeLink.classList.add('active');
-            }
-        });
-    });
+    <section class="archive section-wrap" id="arsiv" aria-labelledby="archive-title">
+      <div class="section-heading"><div><p class="eyebrow">03 — ÖNCEKİ ÇALIŞMALAR</p><h2 id="archive-title">Sergi arşivi</h2></div><p class="heading-note">Önceki sergilerden seçilmiş çalışmalar.</p></div>
+      <div class="archive-feature"><a href="img/afiş.jpg" data-lightbox data-caption="Ardındakiler · 1 Aralık 2025"><img src="img/afiş.jpg" alt="Ardındakiler çevrimiçi sergi afişi, 1 Aralık 2025" loading="lazy"></a><div><p class="eyebrow">2025 · ÇEVRİMİÇİ SERGİ</p><h3>Ardındakiler</h3><p>Önceki kişisel sergiden eser seçkisi.</p></div></div>
+      <div class="archive-grid">
+        <a class="archive-card" href="img/sergi1.jpeg" data-lightbox data-caption="Önceki sergilerden eser 01"><img src="img/sergi1.jpeg" alt="Önceki sergilerden eser 1" loading="lazy"><span>01</span></a>
+        <a class="archive-card" href="img/sergi2.jpeg" data-lightbox data-caption="Önceki sergilerden eser 02"><img src="img/sergi2.jpeg" alt="Önceki sergilerden eser 2" loading="lazy"><span>02</span></a>
+        <a class="archive-card" href="img/sergi3.jpeg" data-lightbox data-caption="Önceki sergilerden eser 03"><img src="img/sergi3.jpeg" alt="Önceki sergilerden eser 3" loading="lazy"><span>03</span></a>
+        <a class="archive-card" href="img/sergi4.jpeg" data-lightbox data-caption="Önceki sergilerden eser 04"><img src="img/sergi4.jpeg" alt="Önceki sergilerden eser 4" loading="lazy"><span>04</span></a>
+        <a class="archive-card" href="img/sergi5.jpeg" data-lightbox data-caption="Önceki sergilerden eser 05"><img src="img/sergi5.jpeg" alt="Önceki sergilerden eser 5" loading="lazy"><span>05</span></a>
+        <a class="archive-card" href="img/sergi6.jpg" data-lightbox data-caption="Önceki sergilerden eser 06"><img src="img/sergi6.jpg" alt="Önceki sergilerden eser 6" loading="lazy"><span>06</span></a>
+        <a class="archive-card" href="img/sergi7.jpeg" data-lightbox data-caption="Önceki sergilerden eser 07"><img src="img/sergi7.jpeg" alt="Önceki sergilerden eser 7" loading="lazy"><span>07</span></a>
+        <a class="archive-card" href="img/sergi8.jpeg" data-lightbox data-caption="Önceki sergilerden eser 08"><img src="img/sergi8.jpeg" alt="Önceki sergilerden eser 8" loading="lazy"><span>08</span></a>
+        <a class="archive-card" href="img/sergi9.jpeg" data-lightbox data-caption="Önceki sergilerden eser 09"><img src="img/sergi9.jpeg" alt="Önceki sergilerden eser 9" loading="lazy"><span>09</span></a>
+        <a class="archive-card" href="img/sergi10.jpeg" data-lightbox data-caption="Önceki sergilerden eser 10"><img src="img/sergi10.jpeg" alt="Önceki sergilerden eser 10" loading="lazy"><span>10</span></a>
+        <a class="archive-card" href="img/sergi11.jpeg" data-lightbox data-caption="Önceki sergilerden eser 11"><img src="img/sergi11.jpeg" alt="Önceki sergilerden eser 11" loading="lazy"><span>11</span></a>
+        <a class="archive-card" href="img/sergi12.jpeg" data-lightbox data-caption="Önceki sergilerden eser 12"><img src="img/sergi12.jpeg" alt="Önceki sergilerden eser 12" loading="lazy"><span>12</span></a>
+        <a class="archive-card" href="img/sergi13.jpeg" data-lightbox data-caption="Önceki sergilerden eser 13"><img src="img/sergi13.jpeg" alt="Önceki sergilerden eser 13" loading="lazy"><span>13</span></a>
+        <a class="archive-card" href="img/sergi14.jpeg" data-lightbox data-caption="Önceki sergilerden eser 14"><img src="img/sergi14.jpeg" alt="Önceki sergilerden eser 14" loading="lazy"><span>14</span></a>
+        <a class="archive-card" href="img/sergi15.jpeg" data-lightbox data-caption="Önceki sergilerden eser 15"><img src="img/sergi15.jpeg" alt="Önceki sergilerden eser 15" loading="lazy"><span>15</span></a>
+        <a class="archive-card" href="img/sergi16.jpeg" data-lightbox data-caption="Önceki sergilerden eser 16"><img src="img/sergi16.jpeg" alt="Önceki sergilerden eser 16" loading="lazy"><span>16</span></a>
+        <a class="archive-card" href="img/sergi17.jpeg" data-lightbox data-caption="Önceki sergilerden eser 17"><img src="img/sergi17.jpeg" alt="Önceki sergilerden eser 17" loading="lazy"><span>17</span></a>
+        <a class="archive-card" href="img/sergi18.jpeg" data-lightbox data-caption="Önceki sergilerden eser 18"><img src="img/sergi18.jpeg" alt="Önceki sergilerden eser 18" loading="lazy"><span>18</span></a>
+        <a class="archive-card" href="img/sergi19.jpeg" data-lightbox data-caption="Önceki sergilerden eser 19"><img src="img/sergi19.jpeg" alt="Önceki sergilerden eser 19" loading="lazy"><span>19</span></a>
+        <a class="archive-card" href="img/sergi20.jpeg" data-lightbox data-caption="Önceki sergilerden eser 20"><img src="img/sergi20.jpeg" alt="Önceki sergilerden eser 20" loading="lazy"><span>20</span></a>
+        <a class="archive-card" href="img/sergi21.jpeg" data-lightbox data-caption="Önceki sergilerden eser 21"><img src="img/sergi21.jpeg" alt="Önceki sergilerden eser 21" loading="lazy"><span>21</span></a>
+        <a class="archive-card" href="img/sergi22.jpeg" data-lightbox data-caption="Önceki sergilerden eser 22"><img src="img/sergi22.jpeg" alt="Önceki sergilerden eser 22" loading="lazy"><span>22</span></a>
+        <a class="archive-card" href="img/sergi23.jpeg" data-lightbox data-caption="Önceki sergilerden eser 23"><img src="img/sergi23.jpeg" alt="Önceki sergilerden eser 23" loading="lazy"><span>23</span></a>
+        <a class="archive-card" href="img/sergi24.jpeg" data-lightbox data-caption="Önceki sergilerden eser 24"><img src="img/sergi24.jpeg" alt="Önceki sergilerden eser 24" loading="lazy"><span>24</span></a>
+        <a class="archive-card" href="img/sergi25.jpeg" data-lightbox data-caption="Önceki sergilerden eser 25"><img src="img/sergi25.jpeg" alt="Önceki sergilerden eser 25" loading="lazy"><span>25</span></a>
+        <a class="archive-card" href="img/sergi26.jpeg" data-lightbox data-caption="Önceki sergilerden eser 26"><img src="img/sergi26.jpeg" alt="Önceki sergilerden eser 26" loading="lazy"><span>26</span></a>
+        <a class="archive-card" href="img/sergi27.jpeg" data-lightbox data-caption="Önceki sergilerden eser 27"><img src="img/sergi27.jpeg" alt="Önceki sergilerden eser 27" loading="lazy"><span>27</span></a>
+        <a class="archive-card" href="img/sergi28.jpeg" data-lightbox data-caption="Önceki sergilerden eser 28"><img src="img/sergi28.jpeg" alt="Önceki sergilerden eser 28" loading="lazy"><span>28</span></a>
+        <a class="archive-card" href="img/sergi29.jpeg" data-lightbox data-caption="Önceki sergilerden eser 29"><img src="img/sergi29.jpeg" alt="Önceki sergilerden eser 29" loading="lazy"><span>29</span></a>
+        <a class="archive-card" href="img/sergi30.jpeg" data-lightbox data-caption="Önceki sergilerden eser 30"><img src="img/sergi30.jpeg" alt="Önceki sergilerden eser 30" loading="lazy"><span>30</span></a>
+      </div>
+      <button class="archive-more" type="button" aria-expanded="false">Arşivin tamamını göster <span>↓</span></button>
+    </section>
 
-    // -------------------- NAVBAR SHRINK --------------------
-    window.addEventListener("scroll", () => {
-        const nav = document.querySelector(".nav-container");
-        if (window.scrollY > 80) {
-            nav.classList.add("shrink");
-        } else {
-            nav.classList.remove("shrink");
-        }
-    });
+    <section class="contact section-wrap" id="iletisim" aria-labelledby="contact-title">
+      <p class="eyebrow">04 — İLETİŞİM</p><h2 id="contact-title">Bir not bırakın.</h2>
+      <div class="contact-bottom"><a class="email-link" href="mailto:anilertok@gmail.com">anilertok@gmail.com <span>↗</span></a><div class="social-links"><a href="https://www.instagram.com/anilertok/?hl=en" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.linkedin.com/in/anil-ertok-026910279/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://x.com/anilertok" target="_blank" rel="noopener noreferrer">X ↗</a><a href="https://dergipark.org.tr/tr/pub/@ertok17" target="_blank" rel="noopener noreferrer">DergiPark ↗</a><a href="https://www.egitimyayinevi.com/anil-ertok" target="_blank" rel="noopener noreferrer">Eğitim Yayınevi ↗</a></div></div>
+    </section>
+  </main>
 
-    // -------------------- LIGHTBOX GALERİ --------------------
-    const galleryImages = document.querySelectorAll('.gallery-item img');
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    const closeBtn = document.querySelector('.lightbox .close');
+  <footer><a class="footer-mark" href="#baslangic">ANIL ERTOK</a><span>© 2026 · Tüm hakları saklıdır.</span><a href="#baslangic">Başa dön ↑</a></footer>
 
-    galleryImages.forEach(img => {
-        img.addEventListener('click', () => {
-            lightbox.style.display = 'flex';
-            lightboxImg.src = img.src;
-        });
-    });
-
-    // Kapatma butonu
-    closeBtn.addEventListener('click', () => {
-        lightbox.style.display = 'none';
-    });
-
-    // Boş alana tıklayınca kapanma
-    lightbox.addEventListener('click', (e) => {
-        if (e.target === lightbox) {
-            lightbox.style.display = 'none';
-        }
-    });
-});
-
-    </script>
-
-
-    <!-- PROJELER -->
-<section id="projeler" class="section fade-in">
-    <h2>Sergi Çalışmaları</h2>
-
-        <!-- Afiş -->
-    <div class="sergi-afis">
-        <img src="img/afiş.jpg" alt="Sergi Afişi">
-       <div class="afis-aciklama">
-    <h3>2025 Ardındakiler</h3>
-    <p>Anıl Ertok’un en son sergi çalışması</p>
-</div>
-    </div>
-
-    <div class="gallery">
-    <div class="gallery-item"><img src="img/sergi1.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi2.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi3.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi4.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi5.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi6.jpg"></div>
-    <div class="gallery-item"><img src="img/sergi7.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi8.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi9.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi10.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi11.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi12.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi13.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi14.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi15.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi16.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi17.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi18.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi19.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi20.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi21.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi22.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi23.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi24.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi25.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi26.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi27.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi28.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi29.jpeg"></div>
-    <div class="gallery-item"><img src="img/sergi30.jpeg"></div>
-</div>
-
-<button id="loadMoreBtn" class="load-more">Daha Fazla Sergi Çalışması Göster</button>
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-
-    let items = document.querySelectorAll(".gallery-item");
-    let btn = document.getElementById("loadMoreBtn");
-
-    let showCount = 6;  // her adımda kaç resim açılsın
-    let current = 0;    // başlangıç index
-
-    function showImages() {
-        for (let i = current; i < current + showCount; i++) {
-            if (items[i]) {
-                items[i].style.display = "block";
-            }
-        }
-
-        current += showCount;
-
-        if (current >= items.length) {
-            btn.style.display = "none";
-        }
-    }
-
-    showImages(); // sayfa açıldığında ilk 6 resmi göster
-
-    btn.addEventListener("click", showImages);
-});
-</script>
-
-</section>
-
-
-<!-- LIGHTBOX -->
-<div id="lightbox" class="lightbox">
-    <span class="close">&times;</span>
-    <img class="lightbox-img" id="lightbox-img" src="" alt="Büyük Görsel">
-</div>
-
-
-
-<!-- İLETİŞİM -->
-<section id="iletisim" class="section fade-in">
-    <h2>İletişim</h2>
-
-    <div class="contact-container">
-        <p><strong>E-posta:</strong> <a href="mailto:anilertok@gmail.com">anilertok@gmail.com</a></p>
-        <p><strong>Telefon:</strong> <a href="tel:+905322580025">+90 532 258 00 25</a></p>
-
-        <div class="social-links">
-            <a href="https://x.com/anilertok" target="_blank">X (Twitter)</a>
-            <a href="https://dergipark.org.tr/tr/pub/@ertok17" target="_blank">DergiPark</a>
-            <a href="https://www.egitimyayinevi.com/anil-ertok" target="_blank">Eğitim Yayınevi</a>
-            <a href="https://www.linkedin.com/in/anil-ertok-026910279/" target="_blank">LinkedIn</a>
-            <a href="https://www.instagram.com/anilertok/?hl=en" target="_blank">Instagram</a>
-        </div>
-    </div>
-</section>
-
-<footer>
-    © 2025 Anıl Ertok— Tüm Hakları Saklıdır.
-</footer>
-
-
-
-
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Eser görüntüleyici" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Kapat">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Önceki eser">‹</button>
+    <figure><img class="lightbox-image" src="" alt=""><figcaption></figcaption></figure>
+    <button class="lightbox-next" type="button" aria-label="Sonraki eser">›</button>
+    <span class="lightbox-count" aria-live="polite"></span>
+  </div>
 </body>
 </html>
